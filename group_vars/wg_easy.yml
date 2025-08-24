@@ -1,0 +1,12 @@
+# REQUIRED — bcrypt hash for the web UI login
+wg_easy_password_hash: "$2y$05$q6hIT0amTnXrCDDXUcOmB.4rusXMC.L7Eoxh/rEuskwKx17MN9lfy"
+
+# Tunables
+wg_easy_port: "51821"          # Web UI (TCP)
+wg_easy_wg_port: "51820"       # WireGuard (UDP)
+wg_easy_default_dns: "1.1.1.1" # or your resolver
+wg_easy_allowed_ips: "0.0.0.0/0, ::/0"
+wg_easy_keepalive: "25"
+wg_easy_mtu: "1420"
+
+wg_easy_data_dir: /opt/wg-easy
